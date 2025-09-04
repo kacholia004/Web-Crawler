@@ -1,0 +1,4 @@
+# Created at 2025-08-31T20:54:51.424
+Boot Manifest-JAR contains absolute paths in classpath 'E:\Corporate\Accenture\Training\Projects\Web Crawler Project\Web Crawler\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+

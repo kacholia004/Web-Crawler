@@ -1,0 +1,8 @@
+com\udacity\webcrawler\WebCrawlerTest$TickingClock.class
+com\udacity\webcrawler\profiler\ProfilerImplTest$ProfiledImpl.class
+com\udacity\webcrawler\profiler\ProfilerImplTest$ProfiledInterface.class
+com\udacity\webcrawler\WebCrawlerTest.class
+com\udacity\webcrawler\profiler\ProfilerImplTest.class
+com\udacity\webcrawler\json\ConfigurationLoaderTest.class
+com\udacity\webcrawler\WordCountsTest.class
+com\udacity\webcrawler\json\CrawlResultWriterTest.class
